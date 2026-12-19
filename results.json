@@ -1,0 +1,126 @@
+{
+  "data": "synthetic customers, 4 latent archetypes (src/data.py, seed=42)",
+  "n_customers": 1800,
+  "features": [
+    "recency_days",
+    "frequency_orders",
+    "monetary_spend",
+    "avg_basket_value",
+    "discount_share",
+    "app_sessions_month",
+    "support_tickets",
+    "tenure_months"
+  ],
+  "k_sweep": [
+    {
+      "k": 2,
+      "silhouette": 0.338,
+      "inertia": 9027.69
+    },
+    {
+      "k": 3,
+      "silhouette": 0.384,
+      "inertia": 5960.96
+    },
+    {
+      "k": 4,
+      "silhouette": 0.3656,
+      "inertia": 4722.08
+    },
+    {
+      "k": 5,
+      "silhouette": 0.3218,
+      "inertia": 4400.28
+    },
+    {
+      "k": 6,
+      "silhouette": 0.2738,
+      "inertia": 4132.5
+    },
+    {
+      "k": 7,
+      "silhouette": 0.2585,
+      "inertia": 3954.56
+    },
+    {
+      "k": 8,
+      "silhouette": 0.2507,
+      "inertia": 3770.23
+    }
+  ],
+  "chosen_k_by_silhouette": 3,
+  "chosen_silhouette": 0.384,
+  "cluster_profiles": [
+    {
+      "cluster": 0,
+      "size": 373,
+      "share": 0.2072,
+      "mean_recency_days": 139.95,
+      "mean_frequency_orders": 3.25,
+      "mean_monetary_spend": 153.85,
+      "mean_avg_basket_value": 49.52,
+      "mean_discount_share": 0.28,
+      "mean_app_sessions_month": 1.79,
+      "mean_support_tickets": 0.3,
+      "mean_tenure_months": 55.69,
+      "dominant_true_segment": "dormant_accounts",
+      "dominant_true_segment_share": 1.0
+    },
+    {
+      "cluster": 1,
+      "size": 544,
+      "share": 0.3022,
+      "mean_recency_days": 28.75,
+      "mean_frequency_orders": 14.85,
+      "mean_monetary_spend": 681.66,
+      "mean_avg_basket_value": 46.71,
+      "mean_discount_share": 0.65,
+      "mean_app_sessions_month": 10.3,
+      "mean_support_tickets": 1.61,
+      "mean_tenure_months": 22.07,
+      "dominant_true_segment": "bargain_hunters",
+      "dominant_true_segment_share": 0.989
+    },
+    {
+      "cluster": 2,
+      "size": 883,
+      "share": 0.4906,
+      "mean_recency_days": 9.22,
+      "mean_frequency_orders": 28.83,
+      "mean_monetary_spend": 2962.1,
+      "mean_avg_basket_value": 108.47,
+      "mean_discount_share": 0.15,
+      "mean_app_sessions_month": 21.97,
+      "mean_support_tickets": 1.31,
+      "mean_tenure_months": 42.23,
+      "dominant_true_segment": "loyal_regulars",
+      "dominant_true_segment_share": 0.6342
+    }
+  ],
+  "pca_explained_variance_ratio": [
+    0.4957,
+    0.1982
+  ],
+  "pca_loadings": {
+    "PC1": {
+      "recency_days": -0.454,
+      "frequency_orders": 0.421,
+      "monetary_spend": 0.467,
+      "avg_basket_value": 0.33,
+      "discount_share": -0.194,
+      "app_sessions_month": 0.449,
+      "support_tickets": 0.211,
+      "tenure_months": -0.084
+    },
+    "PC2": {
+      "recency_days": 0.031,
+      "frequency_orders": -0.092,
+      "monetary_spend": 0.039,
+      "avg_basket_value": 0.26,
+      "discount_share": -0.622,
+      "app_sessions_month": -0.095,
+      "support_tickets": -0.36,
+      "tenure_months": 0.629
+    }
+  }
+}
