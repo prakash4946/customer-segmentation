@@ -29,6 +29,12 @@ marketing team could actually act on. No scikit-learn.
 | 1 | 544 (30%) | 29 | 14.8 | 682 | 47 | 0.65 | 10.3 | bargain_hunters (99%) |
 | 2 | 883 (49%) | 9 | 28.8 | 2,962 | 108 | 0.15 | 22.0 | loyal_regulars (63%) |
 
+Note the honest wrinkle: silhouette preferred k=3 over the four latent
+archetypes, merging loyal regulars and premium enthusiasts into one
+high-engagement cluster (they differ mainly in basket size). That is a
+real property of silhouette on overlapping clusters, not a bug -- and a
+reminder to sanity-check k against business usefulness, not just a score.
+
 Reading the table is the deliverable: e.g. a high-recency, low-frequency
 cluster is a reactivation target, while a high-spend, low-discount cluster
 should not be sent blanket discount codes. The dominant-archetype column
